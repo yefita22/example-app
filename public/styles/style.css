@@ -1,0 +1,61 @@
+body {
+    padding: 0px;
+    margin: 0px;
+}
+
+.logo {
+    width: 150px;
+    margin-left: 20px;
+}
+
+.content-nav-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    max-width: 1024px;
+    margin: 0px auto;
+}
+
+.nav-bar-menu {
+    display: flex;
+    list-style: none;
+}
+
+.nav-bar-menu li {
+    margin: 0px 15px;
+    font-size: 20px;
+}
+
+.nav-bar-menu li a {
+    text-decoration: none;
+    color: #000;
+}
+
+.nav-bar-menu li a:hover {
+    color: aqua;
+}
+
+.ID {
+    margin-right: 0px !important;
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0px auto;
+}
+
+.container-2 {
+    max-width: 1024px;
+    margin: 0px auto;
+}
+
+.container-3 {
+    max-width: 1024px;
+    margin: 0px auto;
+}
+
+.justify-center {
+    display: flex;
+    justify-content: center;
+}
+
